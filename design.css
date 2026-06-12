@@ -1,0 +1,295 @@
+body{
+    display: grid;
+    grid-template-columns: 25% 1fr ;
+    grid-template-rows: auto 80% auto;
+    grid-template-areas: 
+    "header header"
+    "aside   section"
+    "footer   footer";
+    margin: 0;
+    min-height: 100vh;
+    
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: bold;
+   
+}    
+
+header{
+    display: flex;
+    background-color: gray;
+    grid-area: header;
+    align-items: center;
+    padding: 10px 20px;
+}
+header h1{
+    margin: 0;
+    font-size: 1.8rem;
+}
+
+/*PRINCIPAL*/
+
+.InicioI{
+  display: grid;
+  grid-area: section;
+  
+}
+.FondoI{
+  grid-row: 2;
+  
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.FondoI img{
+  display: flex;
+  width: 90%;
+  height: 90%;
+  object-fit: contain;
+  flex-shrink: 1;
+}
+/*CLIENTES*/
+
+.PrincipalC{
+  display: grid;
+  grid-area: section;
+  
+}
+
+.Registro{
+  grid-row: 2;
+  
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+ padding: 10px 20px;
+  gap: 40px;
+  box-sizing: border-box;
+  
+}
+.Registro a{
+  width: 35%;
+  background-color: white;
+  border: 1px solid black;
+  color: black;
+  border-radius: 90px;
+  text-decoration: none;
+  text-align: center;
+  padding: 10px;
+  font-size: 1rem;
+ 
+}
+.Form{
+  
+display: none;
+
+}
+
+.activo{
+    display: block;
+}
+.formulario{
+    
+    grid-row: 1;
+    background-color: rgb(190, 185, 185);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 90%;
+    padding: 30px;
+    gap: 10px;
+    box-sizing: border-box;
+    
+}
+input{
+    width: 30%;
+    padding: 10px;
+}
+
+table{
+    width: 100%;
+    margin-top: 10px;
+    border-collapse:collapse;
+}
+table, tr, th, td{
+ border: 1px solid black;
+ padding: 10px;
+ text-align: center;
+ 
+}
+#cerrar{
+    width: 20px;
+    height: 20px;
+    text-align: center;
+    padding: 2px;
+    
+}
+/*PRODUCTOS*/
+
+section{
+    grid-area: section;
+    display: grid;
+    grid-template-columns: 100%;
+    grid-template-rows: auto 1fr;
+    background-color: darkgray;
+    /*border: 1px solid black;*/
+    justify-items: center;
+    align-items: center;
+    padding: 20px;
+    
+}
+ 
+main{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    background-color: darkgray;
+    /*border: 1px solid black;*/
+    width: 100%;
+    height: 400px;
+    padding: 20px 0;
+    gap: 30px;
+    justify-content: center;
+    align-content: center;
+    overflow-y: scroll;
+    
+    
+}
+main > div {
+    background-color: #e0e0e0;
+    padding: 15px;
+    border-radius: 8px;
+    width: 180px; /* Ancho fijo ideal para las tarjetas */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+img{
+    display: flex;
+    width: 100%;
+    height: 140px;
+    object-fit: contain;
+   mix-blend-mode:color-burn;
+}
+h2{
+text-align: center;
+font-size: 1.2rem;
+margin: 10px 0 0 0 ;
+}
+aside{
+    grid-area: aside;
+    background-color: darkgray;
+    padding: 10px;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 25px
+}   
+article{
+    display: flex;
+    width: 40px;
+    height: 40px;
+    margin-bottom: 20px;
+}
+ article img{
+    width: 100%;
+    height: 100%;
+ }
+aside a{
+    display: flex;
+    text-decoration: none;
+    background-color: white;
+    justify-content: center;
+    border:  1px solid black;
+    border-radius: 90px;
+    margin-top: 15px;
+    padding: 10px;
+    font-size: 1rem;
+    color: black;
+    transition: background 0.2s;
+}
+a:hover{
+    background: rgb(85, 84, 93);
+    color: white;
+}
+
+ 
+footer{
+    display: flex;
+    background-color: darkgray;
+    grid-area: footer;
+    padding: 10px 20px;
+    justify-content: flex-end;
+    
+}
+footer img{
+    width: 40px;
+    height: 40px;
+}
+@media screen and (max-width: 480px){
+     body{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 10% 35% 45% 10%;
+    grid-template-areas: 
+    "header"
+    "aside"   
+    "section"
+    "footer";
+    margin: 0;
+    min-height: 93vh;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: bold;
+   overflow-y: scroll;
+   gap: 40px;
+   background-color: darkgray;
+}
+
+aside{
+    grid-area: aside;
+    background-color: darkgray;
+    padding: 10px;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}   
+a{
+    display: flex;
+    text-decoration: none;
+    background-color: white;
+    justify-content: center;
+    border:  1px solid black;
+    border-radius: 90px;
+    
+    padding: 10px;
+    font-size: 2rem;
+    color: black;
+}  
+main{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    background-color: gray;
+    border: 1px solid black;
+    width: 80%;
+    max-height: 90%;
+    padding: 30px;
+    overflow-y: scroll;
+    gap: 40px;
+    justify-content: space-around;
+    align-content: safe center;
+    box-sizing: border-box;
+    
+}
+.Registro a{
+  width: 60%;
+  
+  margin: 0;
+}
+}
