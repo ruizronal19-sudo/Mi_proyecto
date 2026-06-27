@@ -1,8 +1,13 @@
 <?php
 
-include'DB.php';
+include 'DB.php';
+
+if (!isset($_GET['id']) || empty($_GET['id'])) {
+    die("error: Por favor, introduce un ID en la URL. Ejemplo: edit.php?id=1");
+}
 
 $id = $_GET['id'];
+
 $result = $conn->query(
     "SELECT * FROM users WHERE id=$id"
 );
@@ -14,9 +19,9 @@ if (isset($_POST['update'])){
 $Nombre = $_POST ['Nombre'];
 $Correo = $_POST ['Correo'];
 $Documento = $_POST ['Documento'];
-$Dirección = $_POST ['Dirección'];
+$Direccion = $_POST ['Dirección'];
 
-$sql = "UPDATE users SET Nombre='$Nombre' , Correo='$Correo' , Documento='$Documento' , Dirección='$Dirección'
+$sql = "UPDATE users SET Nombre='$Nombre' , Correo='$Correo' , Documento='$Documento' , Dirección='$Direccion'
 
 WHERE id=$id";
 
